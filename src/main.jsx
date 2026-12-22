@@ -1,5 +1,6 @@
 import React, {useEffect, useState} from "react";
 import {createRoot} from "react-dom/client";
+import {Analytics} from "@vercel/analytics/react";
 import "./styles.css";
 import ChessGame from "./Chess.jsx";
 
@@ -73,6 +74,7 @@ function App(){
       {page==="leaderboard" && <Leaderboard players={players}/>}
       {page==="profile" && <Profile you={you} xp={xp} rank={rank}/>}
     </main>
+    <Analytics />
   </div>
 }
 
